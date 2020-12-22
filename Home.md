@@ -14,6 +14,6 @@ At the beginning of the game the agent is slow and as he catches Pokemons he bec
 
 # Photos of the game
 
-https://drive.google.com/file/d/16GWWl3sWj0sy24q74kbSlEYWxeNMO49d/view?usp=sharing
+https://ibb.co/g7zkBnM
 
 # Our Grades
