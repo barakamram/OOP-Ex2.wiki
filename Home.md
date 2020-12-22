@@ -1,1 +1,14 @@
-Welcome to the OOP-Ex2 wiki!
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pokémon_logo.svg/1200px-International_Pokémon_logo.svg.png)
+
+# Introduction
+We built Pokemon game that built on directional weighted graph.
+
+## The Graph
+An implemantion of directional weighted graph in Java. the algorithm is used to copy any graph, to retrieve if the graph is connected or not, to calculate and retrieve the shortest path from any vertice on the graph to an other vertice.
+
+## The Game
+We built a Pokemon Game that pull the information from the server, We transform the information from the server to useable information to the game.
+In the game we have 24 levels that each level has it own graph.
+The Pokemon need to eat as many Pokemons as he can in the game period time, according to the server we decided where to put our agent.
+
+# Our Grades
