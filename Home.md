@@ -9,6 +9,11 @@ An implemantion of directional weighted graph in Java. the algorithm is used to 
 ## The Game
 We built a Pokemon Game that pull the information from the server, We transform the information from the server to useable information to the game.
 In the game we have 24 levels that each level has it own graph.
-The Pokemon need to eat as many Pokemons as he can in the game period time, according to the server we decided where to put our agent.
+The Pokeball need to catch as many Pokemons as he can in the game's period time, so, The Pokemon need to choose the shortest path to do it, according to the server information we decided where to put our agent at first.
+At the beginning of the game the agent is slow and as he catches Pokemons he become faster, after the catch another Pokemon is added to the game.
+
+# Photos of the game
+
+https://drive.google.com/file/d/16GWWl3sWj0sy24q74kbSlEYWxeNMO49d/view?usp=sharing
 
 # Our Grades
